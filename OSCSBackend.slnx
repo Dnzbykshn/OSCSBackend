@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/OSCS.Application/OSCS.Application.csproj" />
+    <Project Path="Core/OSCS.Domain/OSCS.Domain.csproj" />
+  </Folder>
+</Solution>
